@@ -15,5 +15,20 @@ span、a、abbr、acronym、b、bdo、big、br、cite、code、dfn、em、font�
 
 如上图所示，W3C没有用块级元素和行内元素对元素进行分类，而是按照**Flow**（流式元素）、**Heading**（标题元素）、**Sectioning**（章节元素）、**Phrasing**（段落元素）、**Embedded**（嵌入元素）、**Interactive**（交互元素）、**Metadata**（元数据元素）来进行分类。
 
+### Flow（流式元素）
 
+在应用程序和文档的主体部分中使用的大部分元素都被分类为流式元素。
 
+`a， abbr， address， area（如果它是map元素的后裔）， article， aside， audio， b， bdi， bdo， blockquote， br， button， canvas， cite， code， command， datalist， del， details， dfn， div， dl，em， embed， fieldset， figure， footer， form， h1， h2， h3， h4， h5， h6， header， hgroup， hr， i， iframe， img， input， ins， kbd， keygen， label， map， mark， math， menu， meter，nav， noscript， object， ol， output， p， pre， progress， q， ruby， s， samp， script， section， select， small， span， strong， style（如果该元素设置了scoped属性）， sub， sup， svg， table，textarea， time， u， ul， var， video， wbr， text`
+
+### Heading（标题元素）
+
+标题式元素定义一个区块/章节（section）（无论是明确的使用章节式内容的元素标记，或者标题式内容自身所隐含的）的标题。
+
+`h1， h2， h3， h4， h5， h6， hgroup`
+
+### Sectioning（章节元素）
+
+章节式元素是用于定义标题及页脚范围的元素。
+
+`article， aside， nav， section`
