@@ -56,3 +56,8 @@ span、a、abbr、acronym、b、bdo、big、br、cite、code、dfn、em、font�
 元数据元素是可以被用于说明其他内容的表现或行为，或者在当前文档和其他文档之间建立联系的元素
 
 `base，command，link，meta，noscript，script，style，title`
+
+## HTML标签嵌套规则
+1. 块级元素与块级元素平级、内嵌元素与内嵌元素平级
+
+
