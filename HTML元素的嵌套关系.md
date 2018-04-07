@@ -32,3 +32,27 @@ span、a、abbr、acronym、b、bdo、big、br、cite、code、dfn、em、font�
 章节式元素是用于定义标题及页脚范围的元素。
 
 `article， aside， nav， section`
+
+### Phrasing（段落元素）
+
+段落式元素是文档中的文本、标记段落级文本的元素。
+
+`a， abbr， area（如果它是map元素的后裔）， audio， b， bdi， bdo， br， button， canvas， cite， code， command， datalist， del（如果其只包含段落式元素）， dfn， em， embed， i，iframe， img， input， ins（如果其只包含段落式元素）， kbd， keygen， label， map（如果其只包含段落式元素）， mark， math， meter， noscript， object， output， progress， q， ruby， s， samp， script，select， small， span， strong， sub， sup， svg， textarea， time， u， var， video， wbr， text`
+
+### Embedded（嵌入元素）
+
+嵌入式元素是引用或插入到文档中其他资源的元素。
+
+`audio， canvas， embed， iframe， img， math， object， svg， video`
+
+### Interactive（交互元素）
+
+交互式元素是专门用于与用户交互的元素。
+
+`a， audio（如果设置了controls属性）， button， details， embed， iframe， img（如果设置了usemap属性）， input（如果type属性不为hidden状态）， keygen， label， menu（如果type属性为toolbar状态），object（如果设置了usemap属性）， select， textarea， video（如果设置了controls属性）`
+
+### Metadata（元数据元素）
+
+元数据元素是可以被用于说明其他内容的表现或行为，或者在当前文档和其他文档之间建立联系的元素
+
+`base，command，link，meta，noscript，script，style，title`
